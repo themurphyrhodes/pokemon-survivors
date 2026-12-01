@@ -210,6 +210,7 @@ const atelier = (): Plugin => ({
 
 // One page per language for the game (index.html, en/, es/, fr/ and zh-tw/index.html; zh-cn/ is made from zh-tw/ by `sitePages`, like the site pages).
 export default defineConfig({
+  base: '/pokemon-survivors/',
   plugins: [sitePages(), simBuildFile(), atelier()],
   // The co-op relay (`relay/`) is its own package with its own Workers test runner.
   test: { exclude: ['**/node_modules/**', '**/.git/**', 'relay/**'] },
